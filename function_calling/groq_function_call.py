@@ -13,9 +13,9 @@ client = Groq(
 )
 
 
-# ### Define Dummy Function
+# 1. Define Function to fetch context
 
-# Defines a dummy function to get the current weather
+# Get the current weather
 def get_current_weather(location):
     """Get the current weather in a given location"""
     weather = {
@@ -35,7 +35,7 @@ def get_current_weather(location):
 
 
 
-# define a function as tools
+# Define a function for LLM to use as a tool
 tools = [
     {
         "type": "function",
